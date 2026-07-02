@@ -3,10 +3,11 @@ requires = ["hatchling >= 1.26"]
 build-backend = "hatchling.build"
 
 [project]
-name = "rag-pipeline"
+name = "rag-pipeline-solution"
 dynamic = ["version"]
+requires = ["Python >= 3.12"]
 
-[project]
 dependencies = [
-  "azure-identity"
+  "azure-identity",
+  "azure-storage-blob"
 ]
