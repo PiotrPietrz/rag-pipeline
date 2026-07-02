@@ -1,0 +1,12 @@
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rag-pipeline"
+dynamic = ["version"]
+
+[project]
+dependencies = [
+  "azure-identity"
+]
